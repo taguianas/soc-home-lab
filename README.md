@@ -64,3 +64,7 @@ Wazuh · Shuffle · TheHive · Docker · VMware Workstation Pro
 This project is a **fully self-hosted Security Operations Centre** built end-to-end on a Windows 11 workstation using industry-standard open-source tooling. It covers the full offensive-defensive lifecycle - infrastructure deployment, attack simulation, threat detection, automated response, system hardening, and incident management - across **six documented phases**, currently under active construction.
 
 > ⚠️ **Work in Progress** - New phases and documentation are added continuously as the project evolves.
+
+## Local secrets
+
+Set `THEHIVE_API_KEY` in the environment of `docker/bridge.py`. Set `INDEXER_PASSWORD`, `API_PASSWORD` and `DASHBOARD_PASSWORD` locally before starting Docker Compose, matching the credentials configured in each service. Never commit these values. Rotate any credentials previously published in this repository.

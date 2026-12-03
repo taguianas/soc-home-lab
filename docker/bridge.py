@@ -1,9 +1,10 @@
 from http.server import HTTPServer, BaseHTTPRequestHandler
 import json
+import os
 import urllib.request
 
 THEHIVE_URL = "http://thehive:9000/api/v1/alert"
-THEHIVE_API_KEY = "pOMxZSAmLaVwhDeQ1uesvn/0r2YC7xoA"
+THEHIVE_API_KEY = os.environ["THEHIVE_API_KEY"]
 
 class WebhookHandler(BaseHTTPRequestHandler):
     def do_POST(self):
